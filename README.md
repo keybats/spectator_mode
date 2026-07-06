@@ -1,6 +1,6 @@
 This is a mod for the game Noita by Nolla Games. It is available on the steam workshop here: https://steamcommunity.com/sharedfiles/filedetails/?id=3409920330.
 
-Lets you look around the world of Noita by increasing how far away from yourself you can move the camera while holding the "hyvä silmä" item.
+The mod lets you look around the world of Noita by increasing how far away from yourself you can move the camera while holding the "hyvä silmä" item.
 
 "Hyvä silmä" and some perks spawn in the starting cave, but you can turn this off in the mod settings. "Hyvä silmä" also has a small chance of spawning in other places.
 
